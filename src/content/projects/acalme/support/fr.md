@@ -15,7 +15,7 @@ faq:
       - "Ce qui est effacé :"
       - list:
           - "ton journal : impatiences, levers, facteurs (y compris ceux que tu as créés), siestes, traitements, notes et tests de sévérité ;"
-          - "tes réglages et ton profil : nom, prénom, mode de suivi, choix iCloud, et les bilans rédigés gardés en mémoire ;"
+          - "tes réglages et ton profil : nom, prénom, mode de suivi, choix iCloud, accord pour les statistiques d'usage, et les bilans rédigés gardés en mémoire ;"
           - "les données affichées dans les widgets et le fichier PDF temporaire de l'agenda de sommeil."
       - "Ensuite, l'app repart comme au premier lancement. Si la sauvegarde iCloud est activée, l'app demande aussi l'effacement à iCloud et attend la fin (20 secondes au maximum) : la copie de ton journal dans iCloud est donc supprimée."
       - "Ce qui n'est pas effacé :"

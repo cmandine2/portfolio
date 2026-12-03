@@ -15,7 +15,7 @@ faq:
       - "What is erased:"
       - list:
           - "your journal: urges to move, times out of bed, factors (including the ones you created), naps, treatments, notes and severity tests;"
-          - "your settings and profile: first and last name, tracking mode, iCloud choice, and the written summaries kept in memory;"
+          - "your settings and profile: first and last name, tracking mode, iCloud choice, consent to usage statistics, and the written summaries kept in memory;"
           - "the data shown in the widgets and the temporary PDF file of the sleep diary."
       - "Then the app starts again as it did the first time you opened it. If the iCloud backup is on, the app also asks iCloud to erase it and waits for it to finish (20 seconds at most): the copy of your journal in iCloud is deleted too."
       - "What is not erased:"
