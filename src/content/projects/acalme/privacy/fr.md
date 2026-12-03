@@ -1,9 +1,10 @@
 ---
 published: true
-updated: 2026-11-19
+updated: 2026-12-03
 summary:
-  - Tes données restent sur ton iPhone. Je n'ai aucun serveur, aucun compte, aucun accès à ton journal.
-  - Aucun suivi, aucune publicité, aucune statistique d'usage, aucun SDK tiers.
+  - Ton journal reste sur ton iPhone. Je n'ai aucun serveur à moi, aucun compte à te demander, aucun accès à ton journal.
+  - Aucune publicité, aucun suivi publicitaire.
+  - Les statistiques d'usage et les rapports de plantage (Firebase, de Google) sont facultatifs, désactivés par défaut, et ne contiennent ni donnée de santé ni contenu de ton journal.
   - Les données de l'app Santé sont seulement lues, jamais modifiées.
   - La sauvegarde dans ton iCloud est facultative et désactivée tant que tu ne la choisis pas.
   - L'analyse et l'IA fonctionnent sur ton appareil.
@@ -13,7 +14,7 @@ summary:
 
 Acalme (iPhone, Apple Watch et widgets) est éditée par Amandine Cousin, qui vit avec le syndrome des jambes sans repos (SJSR) et a créé l'app pour ses propres nuits. Contact : [contact@amandinecousin.com](mailto:contact@amandinecousin.com).
 
-Comme je n'ai accès à aucune de tes données (voir plus bas), je ne les « collecte » pas au sens de la réglementation : elles sont traitées sur ton appareil, sous ton contrôle.
+Comme je n'ai accès ni à ton journal ni à tes données de santé (voir plus bas), je ne les « collecte » pas au sens de la réglementation : elles sont traitées sur ton appareil, sous ton contrôle. La seule collecte concerne les statistiques d'usage et les rapports de plantage, si tu les acceptes.
 
 ## Les données que l'app utilise
 
@@ -35,7 +36,7 @@ L'app n'écrit jamais dans Santé. Tu peux retirer l'autorisation à tout moment
 
 Ce qui est calculé par l'app : les analyses de ton journal, et la phase de la lune (calculée à partir de la date, sans localisation).
 
-L'app n'utilise ni ta position, ni ton identifiant publicitaire, ni tes contacts, ni ton appareil photo.
+L'app n'accède ni à la localisation de ton iPhone, ni à ton identifiant publicitaire, ni à tes contacts, ni à ton appareil photo.
 
 ## Où sont stockées tes données
 
@@ -51,9 +52,30 @@ L'app n'utilise ni ta position, ni ton identifiant publicitaire, ni tes contacts
 
 Les bilans et réponses rédigés de l'onglet Analyse s'appuient, lorsque ton iPhone le permet, sur le modèle de langage intégré à iOS (Apple Intelligence). Apple Intelligence est disponible sur l'iPhone 15 Pro, l'iPhone 15 Pro Max, et sur l'iPhone 16 et les modèles plus récents. Il s'exécute sur ton appareil : ton journal n'est envoyé à aucun serveur pour produire ces textes. Sur un appareil qui ne le propose pas, l'app utilise des textes générés par des règles, également sur l'appareil.
 
+## Statistiques d'usage et rapports de plantage (facultatifs)
+
+Pour savoir comment l'app est utilisée et où elle plante, Acalme peut utiliser Firebase, un service de Google (Google Analytics et Crashlytics). **Rien n'est envoyé sans ton accord** : la question est posée au premier lancement, la réponse par défaut est non, et l'app fonctionne exactement de la même façon si tu refuses.
+
+Si tu acceptes, voici ce qui est envoyé :
+
+- les écrans ouverts (Aujourd'hui, calendrier, Analyse, Réglages) ;
+- quelques actions, sans leur contenu : accueil terminé, choix du suivi avec ou sans montre, agenda de sommeil exporté, question posée dans l'onglet Analyse, test de sévérité terminé ;
+- ton équipement, en trois valeurs : Apple Watch jumelée, autre montre ou bracelet, ou sans montre. Il est déduit de la présence d'une Apple Watch jumelée et du mode de suivi choisi, jamais lu dans Santé ;
+- des informations techniques recueillies par Firebase : modèle de l'appareil, version d'iOS et de l'app, langue, dates et durées d'utilisation, position approximative déduite de l'adresse IP ;
+- en cas de plantage, un rapport technique : l'endroit du code concerné et l'état de l'appareil à ce moment ;
+- des identifiants aléatoires propres à cette installation, qui ne sont ni ton identifiant publicitaire ni l'identifiant de ton appareil.
+
+**Jamais envoyés :** tes données de santé, tes impatiences, ton sommeil, tes traitements, tes scores et réponses au test, tes notes, ton nom, le texte de tes questions.
+
+Ces données servent uniquement à corriger et améliorer l'app, sur la base de ton consentement. Google les traite pour mon compte, éventuellement hors de l'Union européenne, notamment aux États-Unis, avec les garanties prévues par le RGPD ([confidentialité et sécurité dans Firebase](https://firebase.google.com/support/privacy)).
+
+Les rapports de plantage sont conservés 90 jours avant le début de leur suppression. Les données d'usage détaillées sont conservées 14 mois au plus ; des statistiques globales, qui ne désignent personne, peuvent être gardées plus longtemps.
+
+Tu peux changer d'avis à tout moment dans Réglages › « Améliorer Acalme » › « Partager mon usage de l'app ». Le retrait arrête la collecte, efface les rapports pas encore envoyés et réinitialise l'identifiant de mesure. « Supprimer toutes mes données » retire aussi ton accord.
+
 ## Partage avec des tiers
 
-Je ne vends, ne loue et ne partage tes données avec personne. L'app ne contient aucun outil de mesure d'audience, de publicité ou de suivi.
+Je ne vends et ne loue aucune donnée. Le seul outil tiers de mesure dans l'app est Firebase, et seulement avec ton accord (voir ci-dessus). L'app ne contient ni publicité ni suivi d'une app ou d'un site à l'autre.
 
 - Les exports (par exemple l'agenda de sommeil en PDF) sont créés à ta demande ; ils vont là où tu choisis de les envoyer, par exemple ton médecin.
 - Certains écrans proposent des liens vers des sources médicales publiques (ameli, PubMed, etc.). Ils s'ouvrent dans ton navigateur, et ces sites ont leurs propres règles.
@@ -63,11 +85,11 @@ Je ne vends, ne loue et ne partage tes données avec personne. L'app ne contient
 
 Tes données sont conservées tant que tu les gardes dans l'app. Tu peux supprimer des saisies une par une, ou tout effacer d'un coup, à tout moment : Réglages › « Mes données » › « Supprimer toutes mes données ». C'est définitif. Si la sauvegarde iCloud est activée, l'app demande aussi l'effacement de la copie dans iCloud. Le détail de ce qui est effacé, et de ce qui ne l'est pas (par exemple les données de l'app Santé), est dans la [page de support](/fr/projects/acalme/support/).
 
-Désinstaller l'app supprime les données locales de l'appareil. Si tu désinstalles l'app sans avoir utilisé ce bouton, la copie dans ton iCloud reste jusqu'à ce que tu la supprimes : Réglages iOS › ton nom › iCloud › Gérer le stockage › Acalme.
+Désinstaller l'app supprime les données locales de l'appareil. La durée de conservation des statistiques et des rapports de plantage est indiquée plus haut. Si tu désinstalles l'app sans avoir utilisé ce bouton, la copie dans ton iCloud reste jusqu'à ce que tu la supprimes : Réglages iOS › ton nom › iCloud › Gérer le stockage › Acalme.
 
 ## Tes droits
 
-Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, de portabilité, de limitation et d'opposition. Comme tes données sont sur ton appareil (et dans ton iCloud si tu l'as choisi), tu les exerces directement en les consultant, les modifiant ou les supprimant. Tu peux tout effacer à tout moment dans l'app, sans me le demander (voir « Durée de conservation et suppression »). Pour toute question, écris-moi à [contact@amandinecousin.com](mailto:contact@amandinecousin.com). Tu peux aussi saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
+Conformément au RGPD, tu disposes d'un droit d'accès, de rectification, d'effacement, de portabilité, de limitation et d'opposition. Comme ton journal est sur ton appareil (et dans ton iCloud si tu l'as choisi), tu exerces ces droits directement en le consultant, le modifiant ou le supprimant. Pour les statistiques et les rapports de plantage, tu peux retirer ton accord à tout moment dans les Réglages ; ils ne portent ni ton nom ni ton adresse e-mail, et je ne peux en général pas retrouver les tiens parmi les autres. Tu peux tout effacer à tout moment dans l'app, sans me le demander (voir « Durée de conservation et suppression »). Pour toute question, écris-moi à [contact@amandinecousin.com](mailto:contact@amandinecousin.com). Tu peux aussi saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
 
 ## Ce n'est pas un dispositif médical
 

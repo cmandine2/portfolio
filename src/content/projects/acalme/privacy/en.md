@@ -1,9 +1,10 @@
 ---
 published: true
-updated: 2026-11-19
+updated: 2026-12-03
 summary:
-  - Your data stays on your iPhone. I have no server, no accounts, and no access to your journal.
-  - No tracking, no advertising, no usage statistics, no third-party SDKs.
+  - Your journal stays on your iPhone. I run no server, ask for no account, and have no access to your journal.
+  - No advertising, no ad tracking.
+  - Usage statistics and crash reports (Firebase, by Google) are optional, off by default, and contain no health data and nothing from your journal.
   - Data from the Health app is only read, never modified.
   - Backup to your iCloud is optional and off until you choose it.
   - Analysis and AI run on your device.
@@ -13,7 +14,7 @@ summary:
 
 Acalme (iPhone, Apple Watch and widgets) is published by Amandine Cousin, who lives with restless legs syndrome (RLS) and built the app for her own nights. Contact: [contact@amandinecousin.com](mailto:contact@amandinecousin.com).
 
-Since I have no access to any of your data (see below), I do not "collect" it in the regulatory sense: it is processed on your device, under your control.
+Since I have no access to your journal or your health data (see below), I do not "collect" them in the regulatory sense: they are processed on your device, under your control. The only collection concerns usage statistics and crash reports, if you accept them.
 
 ## The data the app uses
 
@@ -35,7 +36,7 @@ The app never writes to Health. You can withdraw permission at any time in Setti
 
 What the app computes: the analyses of your journal, and the moon phase (calculated from the date, without location).
 
-The app does not use your location, your advertising identifier, your contacts or your camera.
+The app does not access your iPhone's location, your advertising identifier, your contacts or your camera.
 
 ## Where your data is stored
 
@@ -51,9 +52,30 @@ The app does not use your location, your advertising identifier, your contacts o
 
 The written summaries and answers in the Analysis tab rely, when your iPhone supports it, on the language model built into iOS (Apple Intelligence). Apple Intelligence is available on iPhone 15 Pro, iPhone 15 Pro Max, and on iPhone 16 and later models. It runs on your device: your journal is not sent to any server to produce these texts. On a device that does not offer it, the app uses rule-based texts, also generated on the device.
 
+## Usage statistics and crash reports (optional)
+
+To learn how the app is used and where it crashes, Acalme can use Firebase, a Google service (Google Analytics and Crashlytics). **Nothing is sent without your consent**: the question is asked on first launch, the default answer is no, and the app works exactly the same if you decline.
+
+If you accept, this is what gets sent:
+
+- the screens you open (Today, calendar, Analysis, Settings);
+- a few actions, without their content: onboarding completed, choice of tracking with or without a watch, sleep diary exported, question asked in the Analysis tab, severity test completed;
+- your equipment, as one of three values: paired Apple Watch, another watch or band, or no watch. It is inferred from whether an Apple Watch is paired and from the tracking mode you chose, never read from Health;
+- technical information gathered by Firebase: device model, iOS and app versions, language, dates and durations of use, approximate location derived from the IP address;
+- after a crash, a technical report: where in the code it happened and the state of the device at that moment;
+- random identifiers specific to this installation, which are neither your advertising identifier nor your device identifier.
+
+**Never sent:** your health data, your episodes, your sleep, your treatments, your test scores and answers, your notes, your name, the text of your questions.
+
+This data is used only to fix and improve the app, on the basis of your consent. Google processes it on my behalf, possibly outside the European Union, including in the United States, with the safeguards required by the GDPR ([Privacy and Security in Firebase](https://firebase.google.com/support/privacy)).
+
+Crash reports are kept for 90 days before their removal begins. Detailed usage data is kept for 14 months at most; aggregate statistics, which identify no one, may be kept longer.
+
+You can change your mind at any time in Settings › "Améliorer Acalme" › "Partager mon usage de l'app" (share my app usage). Withdrawing stops collection, deletes reports not yet sent and resets the measurement identifier. "Delete all my data" also withdraws your consent.
+
 ## Sharing with third parties
 
-I do not sell, rent or share your data with anyone. The app contains no analytics, advertising or tracking tools.
+I do not sell or rent any data. The only third-party measurement tool in the app is Firebase, and only with your consent (see above). The app contains no advertising and no tracking across other apps or websites.
 
 - Exports (for example the sleep diary PDF) are created at your request; they go wherever you choose to send them, for example to your doctor.
 - Some screens offer links to public medical sources (ameli, PubMed, etc.). They open in your browser, and those sites have their own rules.
@@ -63,11 +85,11 @@ I do not sell, rent or share your data with anyone. The app contains no analytic
 
 Your data is kept for as long as you keep it in the app. You can delete entries one by one, or erase everything at once, at any time: Settings › "My data" › "Delete all my data". This is permanent. If the iCloud backup is on, the app also asks for the iCloud copy to be erased. The details of what is erased, and what is not (for example data in the Health app), are on the [support page](/en/projects/acalme/support/).
 
-Uninstalling the app deletes the local data from the device. If you uninstall the app without using this button, the copy in your iCloud stays until you delete it: iOS Settings › your name › iCloud › Manage Storage › Acalme.
+Uninstalling the app deletes the local data from the device. How long statistics and crash reports are kept is stated above. If you uninstall the app without using this button, the copy in your iCloud stays until you delete it: iOS Settings › your name › iCloud › Manage Storage › Acalme.
 
 ## Your rights
 
-Under the GDPR, you have the right to access, rectify, erase, port, restrict and object to the processing of your data. Since your data is on your device (and in your iCloud if you chose so), you exercise these rights directly by viewing, editing or deleting it. You can erase everything at any time in the app, without asking me (see "Retention and deletion"). For any question, write to me at [contact@amandinecousin.com](mailto:contact@amandinecousin.com). You can also lodge a complaint with the CNIL, the French data protection authority ([cnil.fr](https://www.cnil.fr)).
+Under the GDPR, you have the right to access, rectify, erase, port, restrict and object to the processing of your data. Since your journal is on your device (and in your iCloud if you chose so), you exercise these rights directly by viewing, editing or deleting it. For statistics and crash reports, you can withdraw your consent at any time in Settings; they carry neither your name nor your email address, and I generally cannot pick yours out from the others. You can erase everything at any time in the app, without asking me (see "Retention and deletion"). For any question, write to me at [contact@amandinecousin.com](mailto:contact@amandinecousin.com). You can also lodge a complaint with the CNIL, the French data protection authority ([cnil.fr](https://www.cnil.fr)).
 
 ## Not a medical device
 
